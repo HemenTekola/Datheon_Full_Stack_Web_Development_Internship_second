@@ -33,8 +33,5 @@ A responsive weather dashboard built with HTML, CSS, and vanilla JavaScript. It 
 - Current weather: `https://api.openweathermap.org/data/2.5/weather`
 - Five-day forecast: `https://api.openweathermap.org/data/2.5/forecast`
 
-Both requests use metric units, so temperatures are in Celsius and wind speed is in metres per second.
 
-## Note about API keys
 
-Do not publish your personal API key in a public GitHub repository. For a production application, make API requests through a backend service and keep the key in a server-side environment variable.
